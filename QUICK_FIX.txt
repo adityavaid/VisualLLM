@@ -1,0 +1,35 @@
+================================================================================
+  🔧 QUICK FIX - zsh Installation Error
+================================================================================
+
+ERROR YOU SAW:
+  zsh: no matches found: pix2tex[gui]
+
+SOLUTION - USE QUOTES:
+  pip install "pix2tex[gui]"
+
+================================================================================
+
+📝 COPY AND PASTE THIS COMMAND:
+
+pip install "pix2tex[gui]"
+
+================================================================================
+
+WHY?
+  - zsh (macOS default shell) treats [ ] as glob patterns
+  - Quotes tell zsh to treat it as a literal string
+  - This is NOT an error with the package - it's a shell thing!
+
+ALTERNATIVE IF QUOTES DON'T WORK:
+  pip install pix2tex  # Install without GUI extras
+
+================================================================================
+
+✅ AFTER INSTALLATION, RUN:
+
+python check_setup.py       # Verify it's installed
+python test_all_images.py   # Test your handwritten images
+
+================================================================================
+

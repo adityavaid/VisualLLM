@@ -1,0 +1,33 @@
+# Math OCR → LaTeX Pipeline Requirements
+# Compatible with Google Colab and local installations
+
+# Core OCR and Math Recognition
+pix2text>=0.3.0
+
+# Image Processing
+opencv-python-headless>=4.8.0
+pillow>=10.0.0
+
+# LaTeX Parsing and Validation
+pylatexenc>=2.10
+
+# PDF Processing
+pdf2image>=1.16.0
+
+# Deep Learning Backend
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Processing
+numpy>=1.24.0
+
+# Note: For PDF support, you also need poppler-utils:
+# Ubuntu/Debian: sudo apt-get install -y poppler-utils
+# macOS: brew install poppler
+# Google Colab: Already installed
+
+# Optional but recommended for Google Colab
+# (usually pre-installed in Colab)
+# matplotlib>=3.7.0
+# jupyter>=1.0.0
+

@@ -1,0 +1,13 @@
+Math OCR Test Results
+================================================================================
+
+1. WhatsApp Image 2025-12-23 at 3.54.20 PM-2.jpeg
+   Expected: a = (b+q)/5
+   Got: 
+$$
+\begin{matrix} \zeta_{1 3} \in\\ \chi_{2} \in\infty\\ \zeta_{1 3} \times\infty\\ \zeta_{2} \end{matrix}
+$$
+
+   Confidence: 75.00%
+
+2. WhatsApp Image 2025-12-23 at 3.54.20 PM.jpeg
